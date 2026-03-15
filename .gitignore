@@ -1,0 +1,4 @@
+#ignoring binary files
+test
+*.o
+*.out
